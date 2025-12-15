@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OG NORD EST ENGINEERING</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section id="hero">
+  <img src="men at work.jpg" alt="Hero Image">
+  <div class="hero-text">
+    <h1>OG NORD EST ENGINEERING</h1>
+    <p>Precision • Innovation • Engineering Excellence</p>
+  </div>
+</section>
+
+<header>
+  <h1>OG NORD EST ENGINEERING</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+  <h2>About Us</h2>
+  <div class="about-content">
+    <p>OG NORD EST ENGINEERING delivers professional engineering solutions combining expertise, innovation, and precision.</p>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="service-grid">
+    <div class="service-item">
+  <p>Structural Engineering</p> 
+</div>
+ <div class="service-item"> 
+    <div class="service-item">
+      <p>Project Management</p>
+    </div>
+    <div class="service-item">
+      <p>Consulting & Advisory</p>
+    </div>
+    <div class="service-item">
+      <p>Construction Supervision</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+  <h2>Our Projects</h2>
+  <p>Successfully completed projects in these various sectors.</p>
+
+  <div class="project-grid">
+    <img src="project.jpg" alt="Residential Project">
+    <img src="project1.jpg" alt="Commercial Project">
+    <img src="road2.jpg" alt="Industrial Project">
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery-grid">
+    <img src="men at work copy.jpg" alt="Gallery 1">
+    <img src="road (2).jpg" alt="Gallery 2">
+    <img src="works.jpg" alt="Gallery 3">
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+  <h2>Get in Touch</h2>
+  <form name="contact">
+    <input type="text" name="name" placeholder="Your Name" required><br>
+    <input type="email" name="email" placeholder="Your Email" required><br>
+    <textarea name="message" placeholder="Your Message" required></textarea><br>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 OG NORD EST ENGINEERING. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
